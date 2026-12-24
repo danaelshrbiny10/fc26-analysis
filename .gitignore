@@ -221,3 +221,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Re-downloadable dashboard image cache and local report build files
+/powerbi/assets/
+/powerbi/backups/
+/powerbi/*.building.pbix
